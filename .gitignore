@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local env / editor
+.DS_Store
+.env
+.env.*
+.idea/
+.vscode/
+
+# Downloaded model artifacts (large / reproducible via Makefile)
+model_hf/
+model_mlx/
+*.safetensors
+
+# Generated OCR outputs and benchmarks
+output*/
+benchmark_papers/
+results/
+
+# Temporary files
+*.tmp
+*.log
+
+# Local Codex/agent runtime
+.omc/

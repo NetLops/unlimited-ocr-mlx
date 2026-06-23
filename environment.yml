@@ -1,0 +1,23 @@
+name: unlimited-ocr
+channels:
+  - apple
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - numpy>=1.26
+  - pip:
+      - torch>=2.10.0
+      - torchvision>=0.25.0
+      - transformers>=4.57.0
+      - mlx>=0.22.0
+      - safetensors>=0.4.0
+      - huggingface-hub>=0.20.0
+      - Pillow>=10.0.0
+      - pymupdf>=1.23.0
+      - einops>=0.8.0
+      - addict>=2.4.0
+      - easydict>=1.13
+      - psutil>=5.9.0
+      - tqdm>=4.65.0
