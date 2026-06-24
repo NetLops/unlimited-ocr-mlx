@@ -1,0 +1,5 @@
+This repository is based on baidu/Unlimited-OCR (MIT licensed).
+
+Some source files include code adapted from lm-sys/FastChat and the
+Hugging Face Unlimited-OCR reference implementation. Original copyright and
+license notices are preserved where applicable.

@@ -136,3 +136,9 @@ baidu-ocr/
 2. **MPS 限制**: PyTorch MPS 使用 float16 (不支持 bfloat16)，精度略有差异
 3. **MLX 模式**: 需要先完成权重转换；当前单图 gundam/crop 高精度路径已迁移并验证
 4. **首次运行**: 模型加载需要一定时间，后续可考虑量化加速
+
+## 许可证
+
+- 本仓库代码：MIT
+- 基础模型：`baidu/Unlimited-OCR`（MIT）
+- 部分实现参考了 `lm-sys/FastChat` 与 Hugging Face 远程代码，保留了原始出处说明
